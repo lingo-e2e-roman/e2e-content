@@ -5,6 +5,7 @@
     "save": "Enregistrer les modifications",
     "theme": "Thème",
     "privacy": "Confidentialité",
-    "notifications": "Notifications par e-mail"
+    "notifications": "Notifications par e-mail",
+    "workspace": "Nom de l’espace de travail"
   }
 }

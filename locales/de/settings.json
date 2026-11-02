@@ -5,6 +5,7 @@
     "save": "Speichern",
     "theme": "Design",
     "privacy": "Datenschutz",
-    "notifications": "E-Mail-Benachrichtigungen"
+    "notifications": "E-Mail-Benachrichtigungen",
+    "workspace": "Name des Arbeitsbereichs"
   }
 }
