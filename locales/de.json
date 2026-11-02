@@ -15,6 +15,7 @@
     "payByCard": "Mit Karte zahlen"
   },
   "qa": {
-    "banner": "Dein Workspace ist bereit"
+    "banner": "Dein Workspace ist bereit",
+    "after": "Änderungen bleiben nach Synchronisierungen erhalten"
   }
 }

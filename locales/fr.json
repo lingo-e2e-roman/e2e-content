@@ -15,6 +15,7 @@
     "payByCard": "Payer par carte"
   },
   "qa": {
-    "banner": "Votre espace de travail est prêt"
+    "banner": "Votre espace de travail est prêt",
+    "after": "Les modifications sont conservées après les synchronisations"
   }
 }
