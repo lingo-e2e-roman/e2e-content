@@ -13,5 +13,8 @@
   "checkout": {
     "proceed": "Zur Kasse",
     "payByCard": "Mit Karte zahlen"
+  },
+  "qa": {
+    "banner": "Dein Workspace ist bereit"
   }
 }

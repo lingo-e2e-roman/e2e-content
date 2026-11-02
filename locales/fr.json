@@ -13,5 +13,8 @@
   "checkout": {
     "proceed": "Passer à la caisse",
     "payByCard": "Payer par carte"
+  },
+  "qa": {
+    "banner": "Votre espace de travail est prêt"
   }
 }
