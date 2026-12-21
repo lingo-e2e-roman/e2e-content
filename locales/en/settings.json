@@ -5,6 +5,7 @@
     "save": "Save changes",
     "theme": "Theme",
     "privacy": "Privacy",
-    "notifications": "Email notifications"
+    "notifications": "Email notifications",
+    "approval": "Approval required"
   }
 }
