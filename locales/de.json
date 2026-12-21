@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "Lingo-Test-App",
+    "greeting": "Hallo, {name}!",
+    "subtitle": "Übersetze alles, überall und auf einmal."
+  },
+  "cart": {
+    "items": "{count, plural, one {# Artikel} other {# Artikel}}",
+    "checkout": "Zur Kasse gehen",
+    "empty": "Dein Warenkorb ist leer"
+  },
+  "g2.reinstall": "Die neu installierte App synchronisiert weiterhin",
+  "checkout": {
+    "proceed": "Zur Kasse gehen",
+    "payByCard": "Mit Karte bezahlen"
+  },
+  "qa": {
+    "banner": "Dein Workspace ist bereit",
+    "prOnly": "Team einladen"
+  }
+}

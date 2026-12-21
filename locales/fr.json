@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "Application de test Lingo",
+    "greeting": "Bonjour, {name} !",
+    "subtitle": "Traduisez tout, partout, en même temps."
+  },
+  "cart": {
+    "items": "{count, plural, one {# article} many {# articles} other {# articles}}",
+    "checkout": "Passer au paiement",
+    "empty": "Votre panier est vide"
+  },
+  "g2.reinstall": "L’application réinstallée continue de se synchroniser",
+  "checkout": {
+    "proceed": "Passer au paiement",
+    "payByCard": "Payer par carte"
+  },
+  "qa": {
+    "banner": "Votre espace de travail est prêt",
+    "prOnly": "Invitez votre équipe"
+  }
+}
