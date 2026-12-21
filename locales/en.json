@@ -15,6 +15,7 @@
     "payByCard": "Pay by card"
   },
   "qa": {
-    "banner": "Your workspace is ready"
+    "banner": "Your workspace is ready",
+    "after": "Edits survive syncs"
   }
 }
