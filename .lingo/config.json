@@ -1,11 +1,10 @@
 {
   "orgId": "org_lNXmf1TL6b87KvdjrH0M",
-  "engineId": "eng_HfXWDKGbakpysS9WR4ez",
+  "engineId": "eng_z1PwEyjyNs9fLiHtm0aB",
   "sourceLocale": "en",
   "targetLocales": [
     "de",
-    "fr",
-    "es"
+    "fr"
   ],
   "files": [
     {
@@ -25,7 +24,7 @@
       }
     },
     "safety": {
-      "requireApproval": false
+      "requireApproval": true
     }
   }
 }

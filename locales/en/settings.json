@@ -4,8 +4,6 @@
     "language": "Language",
     "save": "Save changes",
     "theme": "Theme",
-    "privacy": "Privacy",
-    "notifications": "Email notifications",
-    "workspace": "Workspace name"
+    "privacy": "Privacy"
   }
 }
