@@ -24,7 +24,7 @@
       }
     },
     "safety": {
-      "requireApproval": false
+      "requireApproval": true
     }
   }
 }
