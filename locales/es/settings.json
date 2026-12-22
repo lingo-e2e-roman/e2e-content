@@ -1,0 +1,11 @@
+{
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "save": "Guardar cambios",
+    "theme": "Tema",
+    "privacy": "Privacidad",
+    "notifications": "Notificaciones por correo electrónico",
+    "workspace": "Nombre del espacio de trabajo"
+  }
+}
